@@ -1,0 +1,121 @@
+[
+  {
+    "ip": "192.168.6.142",
+    "mac": "30:dd:aa:90:b4:eb",
+    "company": "ZHEJIANG DAHUA TECHNOLOGYCO.,LTD",
+    "brand": "dahua",
+    "rtsp": true,
+    "cam_oui": true,
+    "score": 5,
+    "rtsp_paths": [
+      [
+        "Main stream  ch1",
+        "/cam/realmonitor?channel=1&subtype=0"
+      ],
+      [
+        "Sub  stream  ch1",
+        "/cam/realmonitor?channel=1&subtype=1"
+      ],
+      [
+        "Main stream  ch2",
+        "/cam/realmonitor?channel=2&subtype=0"
+      ]
+    ]
+  },
+  {
+    "ip": "192.168.6.188",
+    "mac": "3c:e3:6b:b0:02:09",
+    "company": "Zhejiang Dahua Technology Co., Ltd.",
+    "brand": "dahua",
+    "rtsp": true,
+    "cam_oui": true,
+    "score": 5,
+    "rtsp_paths": [
+      [
+        "Main stream  ch1",
+        "/cam/realmonitor?channel=1&subtype=0"
+      ],
+      [
+        "Sub  stream  ch1",
+        "/cam/realmonitor?channel=1&subtype=1"
+      ],
+      [
+        "Main stream  ch2",
+        "/cam/realmonitor?channel=2&subtype=0"
+      ]
+    ]
+  },
+  {
+    "ip": "192.168.6.198",
+    "mac": "40:7a:a4:c8:8f:76",
+    "company": "ZHEJIANG DAHUA TECHNOLOGYCO.,LTD",
+    "brand": "dahua",
+    "rtsp": true,
+    "cam_oui": true,
+    "score": 5,
+    "rtsp_paths": [
+      [
+        "Main stream  ch1",
+        "/cam/realmonitor?channel=1&subtype=0"
+      ],
+      [
+        "Sub  stream  ch1",
+        "/cam/realmonitor?channel=1&subtype=1"
+      ],
+      [
+        "Main stream  ch2",
+        "/cam/realmonitor?channel=2&subtype=0"
+      ]
+    ]
+  },
+  {
+    "ip": "192.168.6.199",
+    "mac": "40:7a:a4:c7:0a:85",
+    "company": "ZHEJIANG DAHUA TECHNOLOGYCO.,LTD",
+    "brand": "dahua",
+    "rtsp": true,
+    "cam_oui": true,
+    "score": 5,
+    "rtsp_paths": [
+      [
+        "Main stream  ch1",
+        "/cam/realmonitor?channel=1&subtype=0"
+      ],
+      [
+        "Sub  stream  ch1",
+        "/cam/realmonitor?channel=1&subtype=1"
+      ],
+      [
+        "Main stream  ch2",
+        "/cam/realmonitor?channel=2&subtype=0"
+      ]
+    ]
+  },
+  {
+    "ip": "192.168.6.211",
+    "mac": "c0:6d:ed:9f:f1:d4",
+    "company": "Hangzhou Hikvision Digital Technology Co.,Ltd.",
+    "brand": "hikvision",
+    "rtsp": true,
+    "cam_oui": true,
+    "score": 5,
+    "rtsp_paths": [
+      [
+        "Main stream  ch1",
+        "/Streaming/Channels/101"
+      ],
+      [
+        "Sub  stream  ch1",
+        "/Streaming/Channels/102"
+      ],
+      [
+        "Main stream  ch2",
+        "/Streaming/Channels/201"
+      ],
+      [
+        "Sub  stream  ch2",
+        "/Streaming/Channels/202"
+      ]
+    ]
+  }
+]
